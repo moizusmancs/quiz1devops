@@ -4,7 +4,7 @@ import axios from "axios";
 const app = express();
 
 
-app.get("/", async (req, res) => {
+app.get("/solve", async (req, res) => {
   try {
     const response = await axios.get(
       "http://13.239.16.24:8000/challenge?reg=SP23-BCS-003"
