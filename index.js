@@ -7,19 +7,19 @@ const app = express();
 app.get("/solve", async (req, res) => {
   try {
     const response = await axios.get(
-      "http://13.239.16.24:8000/challenge?reg=SP23-BCS-003"
+      "http://13.239.16.24:8000/challenge?reg=SP23-BCS-009"
     );
 
     const { multiplier, numbers } = response.data;
 
     const sum = numbers.reduce((acc, num) => acc + num, 0);
 
-    const result = (sum * multiplier) + 3;
+    const result = (sum * multiplier) + 9;
 
     console.log({ sum, multiplier, result });
 
     res.json({
-       "registration_number": "SP23-BCS-003", 
+       "registration_number": "SP23-BCS-009", 
         "result": result   
     });
 
